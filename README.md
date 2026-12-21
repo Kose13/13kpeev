@@ -86,3 +86,12 @@
 | Файл | Описание |
 |------|----------|
 | [minecraft-magazin.mp4](minecraft-magazin.mp4) | 16 секунди, 1280×720 |
+
+## Крън — Казанлък, дрон 120 m
+
+Стилизиран aerial кадър, генериран с Python, като от DJI Mavic Mini 2 на 120 m, с поглед към центъра на Казанлък. Резолюция 3840×2160, 16:9.
+
+| Файл | Описание |
+|------|----------|
+| [kran_kazanlak_drone_120m_4k_16x9.png](kran_kazanlak_drone_120m_4k_16x9.png) | 4K PNG, 16:9 |
+| [generate_kran_kazanlak_drone.py](generate_kran_kazanlak_drone.py) | Генеративен код със стандартната Python библиотека |
